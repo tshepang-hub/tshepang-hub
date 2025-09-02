@@ -53,65 +53,14 @@ Keep it simple. Make it robust. Ship with confidence.
 
 ---
 
-## Featured projects
+## Projects
 
-Elegant, responsive UIs with practical features. Here are a few highlights:
+Focused on building modern, responsive web apps across React, Node.js, and Firebase.
 
-<!-- Project Cards -->
-
-### 🚗 Tesla Clone
-Responsive landing experience built with HTML/CSS, focused on layout precision and modern interactions.
-
-- Stack: HTML, CSS
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=tesla&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-### 🎬 Netflix Clone
-Authentication-ready UI inspired by Netflix with polished styling and reusable components.
-
-- Stack: HTML, CSS, JavaScript
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=netflix&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-### ▶️ YouTube Clone
-Responsive frontend layout with a focus on media grids, typography, and content density.
-
-- Stack: HTML, CSS, JavaScript
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=youtube&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-### 📝 Google Keep Clone
-Minimal, fast note‑taking app inspired by Google Keep.
-
-- Stack: HTML, CSS, JavaScript
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=keep&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-### 🐦 Twitter (X) Clone
-Clean, pixel‑perfect X (Twitter) UI replication with attention to spacing and states.
-
-- Stack: HTML, CSS
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=twitter&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-### 🛒 Amazon Clone
-E‑commerce experience with React + Firebase, Stripe payments, and Redux state management.
-
-- Stack: React, Firebase, Stripe, Redux
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=amazon&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-### 🏡 Airbnb Clone
-Modern booking UI with React and backend integration patterns.
-
-- Stack: React, Node.js, API Integrations
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=airbnb&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-### 🏥 HealthSpace v1 & FNP
-Healthcare platform concepts for job listings, matching doctors, and streamlined workflows.
-
-- Stack: React, Node.js, Firebase
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=HealthSpace&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-### 💼 Job Portal
-Platform connecting doctors and employers with search and listings.
-
-- Stack: React, Node.js, Firebase
-- <a href="https://github.com/tshepang-hub?tab=repositories&q=job%20portal&type=&language=&sort="><img alt="View Project" src="https://img.shields.io/badge/View%20Project-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
+<div align="center">
+  <a href="https://github.com/tshepang-hub?tab=repositories"><img alt="Explore Repositories" src="https://img.shields.io/badge/Explore%20Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/tshepang-hub"><img alt="Pinned Projects" src="https://img.shields.io/badge/Pinned%20Projects-1F6FEB?style=for-the-badge&logo=pinboard&logoColor=white" /></a>
+</div>
 
 ---
 
